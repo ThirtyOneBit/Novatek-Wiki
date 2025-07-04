@@ -5,16 +5,15 @@ Tags: High Lore Importancy, The Tower
 Created time: February 8, 2025 9:54 PM
 Status: Done
 
-[The Presidential Suite](The%20Novatek%20Tower%20194b4725a77080aa8d64e84bffa6d66e/The%20Presidential%20Suite%20194b4725a77080f19ed9e00be0a6642a.md)
+[The Presidential Suite](The%20Novatek%20Tower/The%20Presidential%20Suite.md)
 
-[High Security Meeting Room](The%20Novatek%20Tower%20194b4725a77080aa8d64e84bffa6d66e/High%20Security%20Meeting%20Room%20194b4725a77080caabbae59eebb72cff.md)
+[High Security Meeting Room](The%20Novatek%20Tower/High%20Security%20Meeting%20Room.md)
 
-[
-**The Surveillance Rooms**](The%20Novatek%20Tower%20194b4725a77080aa8d64e84bffa6d66e/The%20Surveillance%20Rooms%20194b4725a770809495ddd162df652625.md)
+[**The Surveillance Rooms**](The%20Novatek%20Tower/The%20Surveillance%20Rooms.md)
 
-[The Offices of the Tower](The%20Novatek%20Tower%20194b4725a77080aa8d64e84bffa6d66e/The%20Offices%20of%20the%20Tower%20194b4725a77080ff8527fce520994bf0.md)
+[The Offices of the Tower](The%20Novatek%20Tower/The%20Offices%20of%20the%20Tower.md)
 
-[The Entrance Area](The%20Novatek%20Tower%20194b4725a77080aa8d64e84bffa6d66e/The%20Entrance%20Area%20194b4725a77080cc990fd47aba8e8403.md)
+[The Entrance Area](The%20Novatek%20Tower/The%20Entrance%20Area.md)
 
 # Description
 

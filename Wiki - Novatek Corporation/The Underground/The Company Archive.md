@@ -7,7 +7,7 @@ Status: In progress
 
 # Information
 
-The Archive of the Company is located in [The Underground](../The%20Underground%20194b4725a7708040ad76efae8200bcf4.md). In the Archive are there gets  are stored documents.
+The Archive of the Company is located in [The Underground](../The%20Underground.md). In the Archive are there gets  are stored documents.
 
 # Building
 

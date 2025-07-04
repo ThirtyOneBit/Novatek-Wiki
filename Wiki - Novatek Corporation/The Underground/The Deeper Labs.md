@@ -5,11 +5,11 @@ Tags: High Lore Importancy, The Underground
 Created time: February 8, 2025 10:13 PM
 Status: Not started
 
-[The Experiment Room](The%20Deeper%20Labs%20194b4725a7708067b036f43f50ace780/The%20Experiment%20Room%20195b4725a7708059b7ddeb1be7f868e7.md)
+[The Experiment Room](The%20Deeper%20Labs/The%20Experiment%20Room.md)
 
-[Experiment #9642 (The Dark Walker)](The%20Deeper%20Labs%20194b4725a7708067b036f43f50ace780/Experiment%20#9642%20(The%20Dark%20Walker)%20194b4725a770802c8038ef42e5f356ab.md)
+[Experiment #9642 (The Dark Walker)](The%20Deeper%20Labs/Experiment%20#9642%20(The%20Dark%20Walker)%20194b4725a770802c8038ef42e5f356ab.md)
 
-[Experiment #1352 (Wormy)](The%20Deeper%20Labs%20194b4725a7708067b036f43f50ace780/Experiment%20#1352%20(Wormy)%20194b4725a77080fd803bd70d45138e3c.md)
+[Experiment #1352 (Wormy)](The%20Deeper%20Labs/Experiment%20#1352%20(Wormy)%20194b4725a77080fd803bd70d45138e3c.md)
 
 [Experiment #4865 (The Muncher)](The%20Deeper%20Labs%20194b4725a7708067b036f43f50ace780/Experiment%20#4865%20(The%20Muncher)%20194b4725a7708039a61dded1def95883.md)
 
