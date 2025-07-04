@@ -1,0 +1,1 @@
+Novatek Corporation was founded in 1947 by Dr. Adrian Voss in the USA near New Orleans. His goal was to revolutionize the telecommunication of the entire globe. He never appeared in the public and stayed anonymous.8 years after Voss founded Novatek the construction of the Novatek Tower began.
