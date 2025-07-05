@@ -1,6 +1,6 @@
 # The Laboratory
 
-Owner: Antares 
+Owner: 31Bit
 Tags: High Lore Importancy, The Mountain
 Created time: February 8, 2025 9:56 PM
 Status: In progress
@@ -11,4 +11,4 @@ The Laboratory is the place where Novatek creates its Products. The lab had over
 
 # History
 
-In the Beginning the Lab had 8 workers and 3 Rooms. Later because of increase of Workers new rooms had to be added.
+In the Beginning the Lab had 8 workers and 3 Rooms. Later because of an staff increase new rooms had to be added.
